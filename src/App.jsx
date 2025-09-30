@@ -16,7 +16,7 @@ function App() {
       const response = await axios.get(`http://www.omdbapi.com/?apikey=${apiKey}&t=${searchTerm}`)
       setMovie(response.data);
       }
-      catch(err){``
+      catch(err){
         console.error(err.message);
       }
     }    
